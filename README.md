@@ -12,6 +12,8 @@ Python **3.10 ou supérieur** (pour `slots=True`). Aucune bibliothèque externe.
 |---------|------|
 | `livre.py` | Exercice 1 : classe `Livre` |
 | `film.py` | Exercice 2 : classes `Film` et `Favoris` |
+| `comparaison.py` | Exercice 1 : dataclass et `namedtuple` |
+| `captures/` | Captures d'exécution |
 | `test_livre.py` | Tests de l'exercice 1 |
 | `test_film.py` | Tests de l'exercice 2 |
 
@@ -20,6 +22,7 @@ Python **3.10 ou supérieur** (pour `slots=True`). Aucune bibliothèque externe.
 ```bash
 python livre.py
 python film.py
+python comparaison.py
 ```
 
 ## Tests
@@ -27,6 +30,26 @@ python film.py
 ```bash
 python -m unittest -v
 ```
+
+## Captures d'exécution
+
+Images générées à partir de la sortie réelle des commandes.
+
+### Exercice 1 : `Livre`
+
+![Exécution de livre.py](captures/livre.png)
+
+### Exercice 2 : `Film`
+
+![Exécution de film.py](captures/film.png)
+
+### Comparaison avec `namedtuple`
+
+![Exécution de comparaison.py](captures/comparaison.png)
+
+### Tests unitaires
+
+![Exécution des tests](captures/tests.png)
 
 ## Fonctionnalités
 
